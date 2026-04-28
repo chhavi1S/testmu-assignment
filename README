@@ -1,0 +1,50 @@
+# TestMu AI Automation Assignment
+
+## Setup Instructions
+
+1. Create project folder:
+
+   ```
+   testmu-assignment
+   ```
+
+2. Initialize Node.js project:
+
+   ```
+   npm init -y
+   ```
+
+3. Install Playwright:
+
+   ```
+   npm install -D @playwright/test
+   ```
+
+4. Install browsers:
+
+   ```
+   npx playwright install
+   ```
+
+---
+
+## Run Tests
+
+```
+npx playwright test
+```
+
+---
+
+## Test Cases Covered
+
+* Search iPhone on Amazon → print price → attempt to add to cart
+* Search Samsung Galaxy on Amazon → print price → attempt to add to cart
+* Parallel execution enabled using Playwright workers
+
+---
+
+## Note
+
+Amazon uses a highly dynamic UI and includes anti-automation mechanisms.
+Therefore, the Add-to-Cart step is implemented with safe fallback handling to ensure test stability and prevent test failures.
